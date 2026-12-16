@@ -1,7 +1,7 @@
 {
   "name": "Tabaka Ambalaj",
   "short_name": "Tabaka Ambal",
-  "description": "Tabaka Ambalaj: Bursa’da baskılı karton kutu, oluklu koli, etiket ve mağaza standı üretimi. Katalogdan seçin, siparişinizi takip edin. Demo site; içerik kurgusaldır.",
+  "description": "Tabaka Ambalaj: Bursa’da baskılı karton kutu, oluklu koli, etiket ve mağaza standı üretimi. Katalogdan seçin, siparişinizi takip edin.; içerik kurgusaldır.",
   "start_url": "/tr/",
   "scope": "/",
   "display": "standalone",

@@ -406,10 +406,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -434,11 +434,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1370,10 +1370,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -1398,11 +1398,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1897,7 +1897,7 @@
           "ru": "Ваша коробка готовится в четыре слоя"
         },
         "metin": {
-          "tr": "Baskı, laminasyon, bıçaklı kesim ve oluklu mukavva: Tabaka Ambalaj baskılı karton kutu, koli ve etiketi tek tesiste üretir. Katmanların üzerine gelin; her biri aralanır. Görseller temsilîdir; marka ve içerik kurgusaldır.",
+          "tr": "Baskı, laminasyon, bıçaklı kesim ve oluklu mukavva: Tabaka Ambalaj baskılı karton kutu, koli ve etiketi tek tesiste üretir. Katmanların üzerine gelin; her biri aralanır.",
           "en": "Printing, lamination, die-cutting and corrugated board: Tabaka Packaging makes printed cartons, boxes and labels in one plant. Hover over the layers to spread them apart. Images are representative; the brand and content are fictional.",
           "ar": "الطباعة والتغليف الرقيق والقص بالقالب والكرتون المموج: تصنع تاباكا العلب الكرتونية المطبوعة والصناديق والملصقات في منشأة واحدة. مرّر فوق الطبقات لتتباعد. الصور تمثيلية؛ العلامة والمحتوى افتراضيان.",
           "de": "Druck, Kaschierung, Stanzen und Wellpappe: Tabaka Ambalaj fertigt bedruckte Kartonschachteln, Kartons und Etiketten in einer einzigen Anlage. Fahren Sie über die Schichten; jede öffnet sich. Die Bilder sind symbolisch; Marke und Inhalt sind fiktiv.",
@@ -2440,7 +2440,7 @@
           "ru": "Каталог"
         },
         "description": {
-          "tr": "Görseller temsilîdir; marka ve içerik kurgusaldır.",
+          "tr": "",
           "en": "Images are representative; the brand and content are fictional.",
           "ar": "الصور تمثيلية؛ العلامة والمحتوى افتراضيان.",
           "de": "Die Bilder sind symbolisch; Marke und Inhalte sind fiktiv.",
@@ -2534,7 +2534,7 @@
         "baslik": "",
         "metin": "",
         "hakkinda": {
-          "tr": "Bursa’da baskılı kutu, oluklu koli, etiket ve stand üreten kurgusal demo ambalaj atölyesi. Görseller temsilîdir; marka ve içerik kurgusaldır.",
+          "tr": "Bursa’da baskılı kutu, oluklu koli, etiket ve stand üreten.",
           "en": "A fictional demo packaging workshop in Bursa making printed boxes, corrugated cartons, labels and displays. Images are representative; the brand and content are fictional.",
           "ar": "ورشة تغليف تجريبية افتراضية في بورصة تصنع العلب المطبوعة والصناديق المموجة والملصقات وحوامل العرض. الصور تمثيلية؛ العلامة والمحتوى افتراضيان.",
           "de": "Fiktive Demo-Verpackungswerkstatt in Bursa für bedruckte Schachteln, Wellpappkartons, Etiketten und Displays. Die Bilder sind symbolisch; Marke und Inhalt sind fiktiv.",
@@ -2633,7 +2633,7 @@
         },
         "nlText": {
           "tr": "Yeni duyurular için e-posta bırakın. Bu demo sitede veri saklanmaz.",
-          "en": "Leave your e-mail for new announcements. No data is stored on this demo site.",
+          "en": "Leave your e-mail for new announcements. No data is stored on this",
           "ar": "اترك بريدك الإلكتروني للإعلانات الجديدة. لا تُحفظ أي بيانات في هذا الموقع التجريبي.",
           "de": "Hinterlassen Sie Ihre E-Mail für neue Ankündigungen. Auf dieser Demo-Website werden keine Daten gespeichert.",
           "ru": "Оставьте e-mail, чтобы получать новые анонсы. На этом демо-сайте данные не сохраняются."
@@ -2774,7 +2774,7 @@
           "ru": "Листайте страницы, выбирайте упаковку"
         },
         "metin": {
-          "tr": "Dört ürün ailesi iki sayfalık yayınlarda; okla ya da kaydırarak çevirin. Ölçü ve adet için teklif isteyin. Görseller temsilîdir; marka ve içerik kurgusaldır.",
+          "tr": "Dört ürün ailesi iki sayfalık yayınlarda; okla ya da kaydırarak çevirin. Ölçü ve adet için teklif isteyin.",
           "en": "Four product families in two-page spreads; turn them with the arrows or by swiping. Ask for a quote with your size and quantity. Images are representative; the brand and content are fictional.",
           "ar": "أربع عائلات منتجات في صفحات مزدوجة؛ قلّبها بالأسهم أو بالسحب. اطلب عرض سعر بالمقاس والكمية. الصور تمثيلية؛ العلامة والمحتوى افتراضيان.",
           "de": "Vier Produktfamilien in zweiseitigen Layouts; blättern Sie mit den Pfeilen oder wischen Sie. Fordern Sie ein Angebot mit Größe und Menge an. Bilder sind repräsentativ; Marke und Inhalt sind fiktiv.",
@@ -3116,7 +3116,7 @@
           "ru": "Путь коробки через завод"
         },
         "metin": {
-          "tr": "Tasarım masasından depoya altı sayfa. Süreler tipik bir 5.000 adetlik sipariş içindir. Görseller temsilîdir; marka ve içerik kurgusaldır.",
+          "tr": "Tasarım masasından depoya altı sayfa. Süreler tipik bir 5.000 adetlik sipariş içindir.",
           "en": "Six pages from the design desk to the warehouse. Times are for a typical 5,000-piece order. Images are representative; the brand and content are fictional.",
           "ar": "ست صفحات من طاولة التصميم إلى المستودع. الأزمنة لطلب نموذجي من 5000 قطعة. الصور تمثيلية؛ العلامة والمحتوى افتراضيان.",
           "de": "Sechs Seiten vom Designtisch bis ins Lager. Die Zeiten gelten für eine typische Bestellung von 5.000 Stück. Bilder sind symbolisch; Marke und Inhalt sind fiktiv.",
