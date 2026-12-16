@@ -72,10 +72,10 @@
         "ru": "Заявка"
       },
       "description": {
-        "tr": "Üç adımda ambalaj teklif formu (demo).",
-        "en": "Three-step packaging quote form (demo).",
+        "tr": "Üç adımda ambalaj teklif formu.",
+        "en": "Three-step packaging quote form.",
         "ar": "نموذج عرض سعر للتغليف في ثلاث خطوات (تجريبي).",
-        "de": "Dreistufiges Angebotsformular für Verpackung (Demo).",
+        "de": "Dreistufiges Angebotsformular für Verpackung.",
         "ru": "Форма запроса цены на упаковку в три шага (демо)."
       },
       "path": "teklif-al",
